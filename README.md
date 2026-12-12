@@ -84,6 +84,13 @@ Send 6 rapid requests to exhaust the default bucket (`capacity: 5.0`):
 ```bash
 for i in {1..6}; do curl -s -D - -o /dev/null -H "x-api-key: burst-test" http://localhost:3000/users/1 | grep -iE "HTTP/|x-ratelimit|retry-after"; done
 ```
+* **fish shell**
+  ```fish shell
+  for i in (seq 1 10)
+    curl -s -o /dev/null -w "%{http_code}\n" -H "x-api-key: teste" http:// localhost:3000/posts/1
+  end
+
+  ```
 
 **Windows (CMD):**
 ```cmd
