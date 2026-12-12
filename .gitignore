@@ -1,0 +1,25 @@
+# Artefatos de compilação do Rust
+/target
+**/*.rs.bk
+*.pdb
+
+# Variáveis de ambiente locais (mantém apenas o modelo seguro)
+.env
+.env.*
+!.env.example
+
+# Volumes locais ou dumps temporários do Redis
+dump.rdb
+appendonlydir/
+
+# Configurações de IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
