@@ -10,7 +10,7 @@ Projetado para atuar como camada de borda na proteção de microsserviços, APIs
 
 ## 🏗️ Arquitetura e Fluxo de Funcionamento
 
-![Diagrama de Arquitetura](./arquitetura.jpg)
+![Diagrama de Arquitetura](./arquitetura.jpeg)
 
 O Gateway intercepta todas as requisições de entrada, identifica o cliente pela chave `x-api-key` (ou agrupa como `anonimo`) e consulta o estado do algoritmo **Token Bucket** diretamente no Redis por meio de um **Lua Script atômico**.
 
