@@ -8,7 +8,7 @@ A high-performance **Reverse Proxy** and **Distributed Rate Limiter** built with
 
 ## 🏗️ Architecture & Request Lifecycle
 
-![Architecture Diagram](./architecture.jpg)
+![Architecture Diagram](./architecture.jpeg)
 
 ### How It Works
 
